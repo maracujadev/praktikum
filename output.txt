@@ -1,0 +1,25 @@
+Fehler: GeometrischesObjekt: Quader: Parameter breite < 0; Wert: -1.0
+Fehler: GeometrischesObjekt: Wuerfel: Parameter seitenlaenge < 0; Wert: -207.15
+Anzahl: 4
+Quader mit
+Länge = 3.0
+Breite = 4.0
+Höhe = 5.0
+Volumen = 60.0
+Oberfläche = 94.0
+Quader mit
+Länge = 200.0
+Breite = 200.0
+Höhe = 200.0
+Volumen = 8000000.0
+Oberfläche = 240000.0
+Würfel mit
+Seitenlänge = 4.0
+Volumen = 64.0
+Oberfläche = 96.0
+Würfel mit
+Seitenlänge = 200.0
+Volumen = 8000000.0
+Oberfläche = 240000.0
+Gesamtes Volumen: 1.6000124E7
+Gesamte Oberfläche: 480190.0
